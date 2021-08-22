@@ -42,4 +42,4 @@ S.No | Name | Roll No | Interests
 
 ## Uploading an Image 
 
-
+![Nature](https://github.com/nirlepar/MarkdownPractise/blob/main/download.jpg)
