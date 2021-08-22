@@ -1,3 +1,14 @@
+# Table of Content
+
+[Markdown Syntax Demo headline 1](#Markdown-Syntax-Demo-headline-1)
+
+[How to create Table](#How-to-create-Table)
+
+[Creating a Link to a Web and Email Address](#Creating-a-Link-to-a-Web-and-Email-Address)
+
+[Uploading an Image](#Uploading-an-Image)
+
+
 # Markdown Syntax Demo headline 1
 
 We are going to learn the following: 
@@ -30,4 +41,6 @@ S.No | Name | Roll No | Interests
 [Click here to send an email](mailto:nirlepar@gmail.com)
 
 ## Uploading an Image 
+
+![NatureRaw](https://github.com/nirlepar/MarkdownPractise/blob/main/DSC_3513.JPG)
 
