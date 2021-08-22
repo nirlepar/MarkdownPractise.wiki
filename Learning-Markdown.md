@@ -38,9 +38,8 @@ S.No | Name | Roll No | Interests
 
 ### Link to an Email Address
 
-[Click here to send an email](mailto:nirlepar@gmail.com)
+[Click here to send an email](mailto:)
 
 ## Uploading an Image 
 
-![NatureRaw](https://github.com/nirlepar/MarkdownPractise/blob/main/DSC_3513.JPG)
 
