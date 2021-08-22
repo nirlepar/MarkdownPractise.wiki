@@ -28,3 +28,6 @@ S.No | Name | Roll No | Interests
 ### Link to an Email Address
 
 [Click here to send an email](mailto:nirlepar@gmail.com)
+
+## Uploading an Image 
+
