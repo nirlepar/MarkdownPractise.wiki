@@ -32,7 +32,7 @@ S.No | Name | Roll No | Interests
 
 ### Web Link
 
-[ECT main web page](https://sites.google.com/sixpl.com/cwc/study-material)
+[ECT main web page](https://ect.co.in/)
 
 [Digital Marketing Course](https://ect.co.in/digital-marketing-course/)
 
